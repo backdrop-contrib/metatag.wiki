@@ -46,20 +46,3 @@ be enabled.
 
 For further details see the module's project page:
   https://www.drupal.org/project/smartling
-
-
-Developers
---------------------------------------------------------------------------------
-Full API documentation is available in metatag.api.php.
-
-It is not necessary to control Metatag via the entity API, any entity that has
-view modes defined and is not a configuration entity is automatically suitable
-for use.
-
-The meta tags for a given entity object (node, etc) can be obtained as follows:
-  $metatags = metatags_get_entity_metatags($entity_id, $entity_type, $langcode);
-The result will be a nested array of meta tag structures ready for either output
-via drupal_render(), or examining to identify the actual text values.
-
-
-
