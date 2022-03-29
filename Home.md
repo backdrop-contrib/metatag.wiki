@@ -1,6 +1,6 @@
 Welcome to the metatag wiki!
 
-##Quick tips
+## Quick tips
 
 ### Favicons
 
